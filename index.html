@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Memory Game</title>
+  </head>
+  <body>
+    <div class="control-buttons">
+      <span>Start Game</span>
+    </div>
+
+    <div class="info-container">
+      <div class="name">Hello: <span></span></div>
+      <div class="tries">Wrong Tries: <span>0</span></div>
+    </div>
+
+    <div class="memory-game-blocks">
+      <div class="game-block" data-technology="house">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-house"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="house">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-house"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="camera">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-camera"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="camera">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-camera"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="truck">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-truck"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="truck">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-truck"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="headphones">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-headphones"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="headphones">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-headphones"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="face-smile">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-face-smile"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="face-smile">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-face-smile"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="bell">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-bell"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="bell">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-bell"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="croun">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-web-awesome"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="croun">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-web-awesome"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="location">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="location">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="music">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-music"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="music">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-music"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="phone">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+      </div>
+      <div class="game-block" data-technology="phone">
+        <div class="face front"></div>
+        <div class="face back">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+      </div>
+    </div>
+    <button class="again">Play Again</button>
+
+    <audio
+      id="success"
+      src="audio/audio-for-succes.mpeg"
+      preload="auto"
+    ></audio>
+    <audio id="fail" src="audio/audio-for-failed.mpeg" preload="auto"></audio>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
